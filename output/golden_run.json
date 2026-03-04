@@ -1,0 +1,54 @@
+[
+  {
+    "run_id": "019cb5e6-cc41-7093-a8de-44ff89bf6e43",
+    "parameters": {
+      "agent_type": "fundamentals",
+      "experiment_name": "fundamentals-regression_gpt-4o_2026-03-03-17-52-05-8df9119e"
+    },
+    "input": {
+      "input": {
+        "agent_name": "fundamentals",
+        "end_date": "2026-01-01",
+        "start_date": "2025-01-01",
+        "ticker": "AAPL"
+      }
+    },
+    "output": {
+      "ticker": "AAPL",
+      "directional_signal": 0,
+      "confidence_score": 75,
+      "key_metrics": {
+        "roic": 0.8093,
+        "operating_margins": 0.3197,
+        "interest_expense_operating": null,
+        "total_debt": 90678000000.0,
+        "net_debt": 90678000000.0,
+        "net_income_loss": 112010000000.0,
+        "operating_cash_flow": 111482000000.0,
+        "pe_ratio": 35.34,
+        "peg_ratio": 9.37,
+        "revenue_growth_yoy": 3.4255,
+        "ebitda": null
+      },
+      "summary": "Apple Inc. demonstrates strong operational performance with a high ROIC of 80.93% and solid operating margins of 31.97%. However, the operating cash flow slightly trails net income, indicating potential accruals. The P/E ratio of 35.34 and PEG ratio of 9.37 suggest a high valuation, which may not be justified by the moderate revenue growth of 3.43% YoY. The total debt is significant at $90.68 billion, but the company's robust cash flow provides a buffer. The absence of interest expense data limits a full solvency analysis. Overall, the fundamentals are strong, but the high valuation tempers the directional signal to neutral."
+    },
+    "full_output_raw": "{\n    \"ticker\": \"AAPL\",\n    \"directional_signal\": 0,\n    \"confidence_score\": 75,\n    \"key_metrics\": {\n        \"roic\": 0.8093,\n        \"operating_margins\": 0.3197,\n        \"interest_expense_operating\": null,\n        \"total_debt\": 90678000000.0,\n        \"net_debt\": 90678000000.0,\n        \"net_income_loss\": 112010000000.0,\n        \"operating_cash_flow\": 111482000000.0,\n        \"pe_ratio\": 35.34,\n        \"peg_ratio\": 9.37,\n        \"revenue_growth_yoy\": 3.4255,\n        \"ebitda\": null\n    },\n    \"summary\": \"Apple Inc. demonstrates strong operational performance with a high ROIC of 80.93% and solid operating margins of 31.97%. However, the operating cash flow slightly trails net income, indicating potential accruals. The P/E ratio of 35.34 and PEG ratio of 9.37 suggest a high valuation, which may not be justified by the moderate revenue growth of 3.43% YoY. The total debt is significant at $90.68 billion, but the company's robust cash flow provides a buffer. The absence of interest expense data limits a full solvency analysis. Overall, the fundamentals are strong, but the high valuation tempers the directional signal to neutral.\"\n}"
+  },
+  {
+    "run_id": "019cb5e6-cc3a-7363-9d90-8b03d68c4b61",
+    "parameters": {
+      "agent_type": "fundamentals",
+      "experiment_name": "fundamentals-regression_gpt-4o_2026-03-03-17-52-05-8df9119e"
+    },
+    "input": {
+      "input": {
+        "agent_name": "fundamentals",
+        "end_date": "2026-01-01",
+        "start_date": "2025-01-01",
+        "ticker": "MSFT"
+      }
+    },
+    "output": null,
+    "full_output_raw": null
+  }
+]

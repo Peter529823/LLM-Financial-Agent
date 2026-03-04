@@ -1,0 +1,27 @@
+[
+  {
+    "input": {
+      "ticker": "AAPL",
+      "agent_name": "fundamentals"
+    },
+    "expected_output": {
+      "ticker": "AAPL",
+      "directional_signal": 0,
+      "confidence_score": 75,
+      "key_metrics": {
+        "roic": 0.8093,
+        "operating_margins": 0.3197,
+        "interest_expense_operating": null,
+        "total_debt": 90678000000.0,
+        "net_debt": 90678000000.0,
+        "net_income_loss": 112010000000.0,
+        "operating_cash_flow": 111482000000.0,
+        "pe_ratio": 35.34,
+        "peg_ratio": 9.37,
+        "revenue_growth_yoy": 3.4255,
+        "ebitda": null
+      },
+      "summary": "Apple Inc. demonstrates strong operational performance with a high ROIC of 80.93% and solid operating margins of 31.97%. However, the operating cash flow slightly trails net income, indicating potential accruals. The P/E ratio of 35.34 and PEG ratio of 9.37 suggest a high valuation, which may not be justified by the moderate revenue growth of 3.43% YoY. The total debt is significant at $90.68 billion, but the company's robust cash flow provides a buffer. The absence of interest expense data limits a full solvency analysis. Overall, the fundamentals are strong, but the high valuation tempers the directional signal to neutral."
+    }
+  }
+]
