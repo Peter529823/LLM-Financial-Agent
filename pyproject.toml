@@ -1,0 +1,25 @@
+[project]
+name = "llm-finagent-experiment"
+version = "0.1.0"
+description = "Experimentation framework for LLM agents using LangGraph and LangSmith"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langsmith>=0.0.80",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.0.5",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "pandas>=2.0.0",
+    "beautifulsoup4>=4.14.3",
+    "lxml>=6.0.2",
+]
+
+[tool.ruff]
+line-length = 88
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
